@@ -1,0 +1,28 @@
+# Dependencies & Build Artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+backend/target/
+*.jar
+*.war
+*.class
+
+# Environment & Secrets (never commit real credentials)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Archives & Logs
+*.zip
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
